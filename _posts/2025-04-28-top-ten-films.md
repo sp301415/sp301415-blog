@@ -25,11 +25,11 @@ tag: [영화]
 
 안드레이 타르코프스키 *Андрей Тарковский*, 1966
 
-## 삼포 가는 길
+## 최후의 증인
 
-![The Road to Sampo](/static/images/top-ten-films/The%20Road%20To%20Sampo.png)
+![The Last Witness](/static/images/top-ten-films/The%20Last%20Witness.png)
 
-이만희, 1975
+이두용, 1980
 
 ## 올 댓 재즈 *All That Jazz*
 
