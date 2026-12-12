@@ -17,6 +17,8 @@ gem "kramdown-math-sskatex"
 gem "execjs"
 gem "mini_racer"
 
+gem "bigdecimal"
+
 group :jekyll_plugins do
   gem "jekyll-sitemap"
   gem "jekyll-feed"
